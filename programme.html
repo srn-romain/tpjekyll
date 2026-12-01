@@ -16,19 +16,30 @@ title: Programme
 
           <h2 class="h5 section-title">
             {{ session.title }}
-            <!-- TODO : afficher le titre de la session -->
+            {% case session.kind %}
+              {% when "pleniere" %}
+                <span class="badge kind-badge kind-pleniere ms-2">Plénière</span>
+              {% when "pause" %}
+                <span class="badge kind-badge kind-pause ms-2">Pause</span>
+              {% when "atelier" %}
+                <span class="badge kind-badge kind-atelier ms-2">Atelier</span>
+              {% when "demo" %}
+                <span class="badge kind-badge kind-demo ms-2">Démonstration</span>
+              {% else %}
+                <span class="badge kind-badge ms-2">{{ session.kind }}</span>
+            {% endcase %}
           </h2>
 
           <p class="text-secondary small">
             Lieu : {{ session.room }}
           </p>
 
-          <!-- TODO : parcourir les communications de la session -->
-
-          <div class="border-top pt-2 mt-2">
-            <!-- TODO : afficher le titre de la communication -->
-            <!-- TODO : retrouver et afficher l'intervenant -->
-          </div>
+          {% for talk in session.talks %}
+            <div class="border-top pt-2 mt-2">
+              <strong>{{ talk.title }}</strong>
+              <!-- TODO : retrouver et afficher l'intervenant -->
+            </div>
+          {% endfor %}
 
         </div>
       </div>
