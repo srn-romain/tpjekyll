@@ -37,7 +37,7 @@ title: Programme
           {% for talk in session.talks %}
             {% assign speaker = site.data.speakers | where: "id", talk.speaker | first %}
             <div class="border-top pt-2 mt-2">
-              <strong>{{ talk.title }}</strong>{% if speaker %} - <span class="text-secondary">{{ speaker.name }}</span>{% endif %}
+              <strong>{{ talk.title }}</strong> - {% if speaker %}<span class="text-secondary">{{ speaker.name }}</span>{% else %}<span class="text-danger">Intervenant à préciser</span>{% endif %}
             </div>
           {% endfor %}
 
