@@ -11,10 +11,14 @@ title: Intervenants
 </section>
 <section class="container py-5">
   <div class="row g-3">
-    {% for speaker in site.data.speakers %}
-      <div class="col-md-4">
-        {% include speaker-card.html speaker=speaker %}
-      </div>
-    {% endfor %}
+    {% if site.data.speakers and site.data.speakers.size > 0 %}
+      {% for speaker in site.data.speakers %}
+        <div class="col-md-4">
+          {% include speaker-card.html speaker=speaker %}
+        </div>
+      {% endfor %}
+    {% else %}
+      <div class="alert alert-info mb-0">Aucun intervenant n'est défini pour le moment.</div>
+    {% endif %}
   </div>
 </section>
