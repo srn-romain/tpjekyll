@@ -41,3 +41,14 @@
   talks:
     - title: "Projets image et multimédia du Master CIM"
       speaker: claire-durand
+
+- time: "15:30"
+  end: "16:30"
+  title: "Table ronde : Performance et imagerie"
+  room: "Amphithéâtre"
+  kind: "pleniere"
+  talks:
+    - title: "Analyse vidéo du mouvement en natation"
+      speaker: leon-marchand
+    - title: "Préparation physique et suivi visuel"
+      speaker: teddy-riner
