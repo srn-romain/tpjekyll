@@ -1,0 +1,9 @@
+- id: joe-doe
+  name: "Joe Doe"
+  organization: "Université Lyon 2"
+  matiere: "Image 3D"
+
+- id: romain-sieurin
+  name: "Romain Sieurin"
+  organization: "Université Lyon 2"
+  matiere: "Image 4D"
