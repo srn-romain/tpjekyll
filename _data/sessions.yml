@@ -10,10 +10,12 @@
   end: "10:10"
   title: "Images et géométrie"
   room: "Amphithéâtre"
-  kind: "pleniere"
+  kind: "atelier"
   talks:
     - title: "Reconstruction 3D à partir d'images"
       speaker: alice-martin
+    - title: "Analyse d'images médicales"
+      speaker: emma-leclerc
 
 - time: "10:10"
   end: "10:30"

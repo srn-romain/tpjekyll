@@ -32,3 +32,10 @@
   role: "Judoka professionnel"
   topic: "Judo de haut niveau"
   bio: "Il est multiple champion du monde et médaillé olympique en judo."
+
+- id: emma-leclerc
+  name: "Emma Leclerc"
+  affiliation: "Université Lumière Lyon 2"
+  role: "Doctorante"
+  topic: "Analyse d'images médicales"
+  bio: "Elle travaille sur l'application de la vision par ordinateur à l'imagerie médicale."
