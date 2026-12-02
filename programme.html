@@ -5,7 +5,7 @@ title: Programme
 <section class="page-header"><div class="container"><p class="hero-kicker">CIM Days 2027</p><h1 class="section-title">Programme</h1><p class="lead mb-0">Retrouvez les conférences, ateliers et démonstrations de la journée.</p></div></section>
 <section class="container py-5">
   {% for session in site.data.sessions %}
-    <article class="session-card">
+    <article class="session-card{% if session.kind == 'pleniere' %} session-pleniere{% endif %}">
       <div class="d-flex flex-column flex-md-row gap-3">
 
         <div class="session-time">

@@ -11,6 +11,7 @@ body { color: #243247; background: #f7f9fc; }
 .info-card { height: 100%; padding: 1.5rem; }
 .speaker-card { padding: 1.25rem; height: 100%; }
 .session-card { padding: 1.25rem; margin-bottom: 1rem; }
+.session-pleniere { border-left: 5px solid var(--cim-blue); background: #f4f8ff; }
 .session-time { color: var(--cim-blue); font-weight: 800; font-variant-numeric: tabular-nums; }
 .kind-badge { background: var(--cim-pale); color: var(--cim-blue); }
 .btn-cim { background: var(--cim-blue); color: white; border: 0; }
