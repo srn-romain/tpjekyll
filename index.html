@@ -38,3 +38,17 @@ title: Accueil
     {% endfor %}
   </div>
 </section>
+<section class="container pb-5">
+  <h2 class="section-title mb-3">Les temps forts</h2>
+  <div class="row g-3">
+    {% assign highlights = site.data.sessions | where: "kind", "pleniere" %}
+    {% for session in highlights %}
+      <div class="col-md-4">
+        <div class="info-card">
+          <p class="session-time">{{ session.time }}–{{ session.end }}</p>
+          <h3 class="h5 section-title">{{ session.title }}</h3>
+        </div>
+      </div>
+    {% endfor %}
+  </div>
+</section>
