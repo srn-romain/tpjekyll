@@ -1,0 +1,48 @@
+---
+layout: default
+title: Inscription
+---
+<section class="page-header">
+  <div class="container">
+    <p class="hero-kicker">{{ site.data.information.name }}</p>
+    <h1 class="section-title">Inscription</h1>
+    <p class="lead mb-0">Réservez votre place pour la journée scientifique du Master CIM.</p>
+  </div>
+</section>
+<section class="container py-5">
+  <div class="row g-4">
+    <div class="col-lg-8">
+      <div class="info-card">
+        <h2 class="h4 section-title mb-3">Formulaire d'inscription</h2>
+        <form>
+          <div class="mb-3">
+            <label for="fullname" class="form-label">Nom et prénom</label>
+            <input type="text" class="form-control" id="fullname" placeholder="Ex. Alice Martin" required>
+          </div>
+          <div class="mb-3">
+            <label for="email" class="form-label">Adresse e-mail</label>
+            <input type="email" class="form-control" id="email" placeholder="alice.martin@exemple.fr" required>
+          </div>
+          <div class="mb-3">
+            <label for="status" class="form-label">Statut</label>
+            <select class="form-select" id="status">
+              <option value="etudiant">Étudiant(e)</option>
+              <option value="chercheur">Enseignant(e) / Chercheur(se)</option>
+              <option value="pro">Professionnel(le)</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-cim">Valider l'inscription</button>
+        </form>
+      </div>
+    </div>
+    <div class="col-lg-4">
+      <div class="info-card">
+        <h2 class="h5 section-title">Rappel pratique</h2>
+        <p class="mb-1"><strong>Date :</strong> {{ site.data.information.date }}</p>
+        <p class="mb-1"><strong>Lieu :</strong> {{ site.data.information.location }}</p>
+        <p class="mb-1"><strong>Accès :</strong> {{ site.data.information.access }}</p>
+        <p class="mb-0"><strong>Contact :</strong> <a href="mailto:{{ site.data.information.email }}">{{ site.data.information.email }}</a></p>
+      </div>
+    </div>
+  </div>
+</section>
